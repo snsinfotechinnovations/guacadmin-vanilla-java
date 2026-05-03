@@ -1,0 +1,85 @@
+version: '3.9'
+
+# ============================================================
+#  Guacamole Admin Platform – Docker Compose
+#  Starts: MySQL, Apache Guacamole stack, and the admin WAR
+# ============================================================
+
+services:
+
+  # ---- MySQL / MariaDB (shared with Guacamole) ----
+  db:
+    image: mysql:8.0
+    container_name: guacadmin-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-rootpass}
+      MYSQL_DATABASE: guacamole_db
+      MYSQL_USER: guacamole_user
+      MYSQL_PASSWORD: ${DB_PASSWORD:-guacamole_pass}
+    volumes:
+      - db-data:/var/lib/mysql
+      # 1. Guacamole schema first, then admin schema
+      - ./database/guacamole-schema:/docker-entrypoint-initdb.d/01-guacamole
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/02-admin-schema.sql
+    ports:
+      - "3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${MYSQL_ROOT_PASSWORD:-rootpass}"]
+      interval: 10s
+      retries: 10
+
+  # ---- Apache Guacamole guacd daemon ----
+  guacd:
+    image: guacamole/guacd:1.5.4
+    container_name: guacadmin-guacd
+    restart: unless-stopped
+    ports:
+      - "4822:4822"
+
+  # ---- Apache Guacamole web app ----
+  guacamole:
+    image: guacamole/guacamole:1.5.4
+    container_name: guacadmin-guacamole
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      guacd:
+        condition: service_started
+    environment:
+      GUACD_HOSTNAME: guacd
+      MYSQL_HOSTNAME: db
+      MYSQL_DATABASE: guacamole_db
+      MYSQL_USER: guacamole_user
+      MYSQL_PASSWORD: ${DB_PASSWORD:-guacamole_pass}
+    ports:
+      - "8888:8080"
+
+  # ---- Admin Platform (Tomcat 10 + WAR) ----
+  guacadmin:
+    image: tomcat:10.1-jdk17
+    container_name: guacadmin-app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:mysql://db:3306/guacamole_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+      DB_USER: guacamole_user
+      DB_PASSWORD: ${DB_PASSWORD:-guacamole_pass}
+      SMTP_HOST: ${SMTP_HOST:-smtp.gmail.com}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      MAIL_USER: ${MAIL_USER:-admin@example.com}
+      MAIL_PASS: ${MAIL_PASS:-changeme}
+      APP_BASE_URL: ${APP_BASE_URL:-http://localhost:8080/guacadmin}
+      LOG_PATH: /var/log/guacadmin
+    volumes:
+      - ./target/guacadmin.war:/usr/local/tomcat/webapps/guacadmin.war
+      - guacadmin-logs:/var/log/guacadmin
+    ports:
+      - "8080:8080"
+
+volumes:
+  db-data:
+  guacadmin-logs:
