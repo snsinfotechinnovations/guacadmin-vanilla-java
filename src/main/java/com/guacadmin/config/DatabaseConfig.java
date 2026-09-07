@@ -39,6 +39,9 @@ public class DatabaseConfig {
         config.addDataSourceProperty("prepStmtCacheSize", "250");
         config.addDataSourceProperty("prepStmtCacheSqlLimit", "2048");
         config.addDataSourceProperty("useServerPrepStmts", "true");
+        // added to resolve database error issue
+
+        config.setDriverClassName("com.mysql.cj.jdbc.Driver"); // Add this line
 
         dataSource = new HikariDataSource(config);
         log.info("HikariCP pool initialized. MaxSize={}", maxPoolSize);
