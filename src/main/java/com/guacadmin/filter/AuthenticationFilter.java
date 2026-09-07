@@ -1,9 +1,10 @@
 package com.guacadmin.filter;
 
 import com.guacadmin.model.AppUser;
+import com.guacadmin.config.ServiceLocator;
+import com.guacadmin.service.PermissionService;
 import com.guacadmin.service.impl.AuthServiceImpl;
 import jakarta.servlet.*;
-import jakarta.servlet.annotation.WebFilter;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
@@ -29,6 +30,7 @@ public class AuthenticationFilter implements Filter {
         HttpSession session = req.getSession(false);
 
         String path = req.getServletPath();
+        if (req.getPathInfo() != null) path += req.getPathInfo();
         String username = (session != null) ? (String) session.getAttribute(AuthServiceImpl.SESSION_USER_KEY) : null;
 
         if (username == null || username.isBlank()) {
@@ -41,28 +43,33 @@ public class AuthenticationFilter implements Filter {
             return;
         }
 
-        // Role-based access control
         String role = (String) session.getAttribute(AuthServiceImpl.SESSION_ROLE_KEY);
-        if (isAdminOnlyPath(path) && !AppUser.Role.ADMIN.name().equals(role)) {
-            log.warn("Forbidden access to {} by user '{}' with role {}", path, username, role);
-            if (isApiPath(path)) {
-                res.sendError(HttpServletResponse.SC_FORBIDDEN, "Insufficient permissions");
-            } else {
-                res.sendRedirect(req.getContextPath() + "/admin/dashboard?error=forbidden");
-            }
+        AppUser.Role userRole = parseRole(role);
+        if (userRole == null) {
+            res.sendError(HttpServletResponse.SC_FORBIDDEN, "Insufficient permissions");
             return;
         }
 
+        if (!isApiPath(path)) {
+            PermissionService permissionService = ServiceLocator.get(PermissionService.class);
+            if (!permissionService.canAccess(userRole, path)) {
+                log.warn("Forbidden access to {} by user '{}' with role {}", path, username, role);
+                res.sendError(HttpServletResponse.SC_FORBIDDEN, "Insufficient permissions");
+                return;
+            }
+            req.setAttribute("allowedPages", permissionService.getMenuForRole(userRole));
+        }
         chain.doFilter(request, response);
-    }
-
-    private boolean isAdminOnlyPath(String path) {
-        return path.startsWith("/admin/users") && (path.contains("/create") || path.contains("/delete")
-            || path.contains("/edit") || path.contains("/lock") || path.contains("/unlock"));
     }
 
     private boolean isApiPath(String path) {
         return path.startsWith("/api/");
+    }
+
+    private AppUser.Role parseRole(String role) {
+        if (role == null) return null;
+        try { return AppUser.Role.valueOf(role); }
+        catch (IllegalArgumentException e) { return null; }
     }
 
     private String encodeUrl(String url) {

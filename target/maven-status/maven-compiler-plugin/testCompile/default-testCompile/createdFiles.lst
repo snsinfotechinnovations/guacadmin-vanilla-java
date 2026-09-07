@@ -1,3 +1,4 @@
-com\guacadmin\service\PasswordHasherTest.class
 com\guacadmin\service\AuthServiceTest.class
+com\guacadmin\service\PasswordHasherTest.class
+com\guacadmin\service\PermissionServiceTest.class
 com\guacadmin\service\UserServiceTest.class

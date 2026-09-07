@@ -184,6 +184,15 @@
     </servlet-mapping>
 
     <servlet>
+        <servlet-name>PermissionServlet</servlet-name>
+        <servlet-class>com.guacadmin.controller.PermissionServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PermissionServlet</servlet-name>
+        <url-pattern>/admin/permissions</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
         <servlet-name>ApiReportServlet</servlet-name>
         <servlet-class>com.guacadmin.controller.ApiReportServlet</servlet-class>
     </servlet>

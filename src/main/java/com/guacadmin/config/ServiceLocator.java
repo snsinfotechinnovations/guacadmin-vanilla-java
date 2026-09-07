@@ -36,6 +36,7 @@ public class ServiceLocator {
         GuacamoleUserDao guacUserDao = new GuacamoleUserDaoImpl();
         GuacamoleConnectionDao guacConnectionDao = new GuacamoleConnectionDaoImpl();
         GuacamoleConnectionHistoryDao guacHistoryDao = new GuacamoleConnectionHistoryDaoImpl();
+        PagePermissionDao pagePermissionDao = new PagePermissionDaoImpl();
 
         // --- Services ---
         AuditService auditService = new AuditServiceImpl(auditLogDao, appConfig);
@@ -46,6 +47,7 @@ public class ServiceLocator {
         AuthService authService = new AuthServiceImpl(appUserDao, auditService, emailService, passwordHasher, appConfig);
         ConnectionService connectionService = new ConnectionServiceImpl(guacConnectionDao, guacHistoryDao, guacUserDao, auditService);
         ReportService reportService = new ReportServiceImpl(guacHistoryDao, guacConnectionDao, guacUserDao, appUserDao);
+        PermissionService permissionService = new PermissionServiceImpl(pagePermissionDao);
 
         // --- Register ---
         registry.put(AppUserDao.class, appUserDao);
@@ -53,6 +55,7 @@ public class ServiceLocator {
         registry.put(GuacamoleUserDao.class, guacUserDao);
         registry.put(GuacamoleConnectionDao.class, guacConnectionDao);
         registry.put(GuacamoleConnectionHistoryDao.class, guacHistoryDao);
+        registry.put(PagePermissionDao.class, pagePermissionDao);
 
         registry.put(AuditService.class, auditService);
         registry.put(EmailService.class, emailService);
@@ -60,6 +63,7 @@ public class ServiceLocator {
         registry.put(AuthService.class, authService);
         registry.put(ConnectionService.class, connectionService);
         registry.put(ReportService.class, reportService);
+        registry.put(PermissionService.class, permissionService);
         registry.put(PasswordHasher.class, passwordHasher);
 
         log.info("ServiceLocator initialized with {} components.", registry.size());

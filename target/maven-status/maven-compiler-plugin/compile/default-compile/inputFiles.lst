@@ -9,6 +9,7 @@ C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guac
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\controller\ForgotPasswordServlet.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\controller\LoginServlet.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\controller\LogoutServlet.java
+C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\controller\PermissionServlet.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\controller\ReportServlet.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\controller\ResetPasswordServlet.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\controller\UserManagementServlet.java
@@ -22,6 +23,8 @@ C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guac
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\dao\impl\GuacamoleConnectionDaoImpl.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\dao\impl\GuacamoleConnectionHistoryDaoImpl.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\dao\impl\GuacamoleUserDaoImpl.java
+C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\dao\impl\PagePermissionDaoImpl.java
+C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\dao\PagePermissionDao.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\dto\LoginResult.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\exception\AppException.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\exception\GlobalExceptionHandler.java
@@ -33,6 +36,7 @@ C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guac
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\model\GuacamoleConnection.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\model\GuacamoleConnectionHistory.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\model\GuacamoleUser.java
+C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\model\PageDefinition.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\AuditService.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\AuthService.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\ConnectionService.java
@@ -41,7 +45,9 @@ C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guac
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\impl\AuthServiceImpl.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\impl\ConnectionServiceImpl.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\impl\EmailServiceImpl.java
+C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\impl\PermissionServiceImpl.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\impl\ReportServiceImpl.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\impl\UserServiceImpl.java
+C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\PermissionService.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\ReportService.java
 C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\src\main\java\com\guacadmin\service\UserService.java

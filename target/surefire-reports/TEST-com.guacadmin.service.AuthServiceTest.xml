@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.guacadmin.service.AuthServiceTest" time="3.783" tests="7" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.guacadmin.service.AuthServiceTest" time="3.804" tests="7" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files (x86)\jdk\bin"/>
-    <property name="sun.java.command" value="C:\Users\ADMIN\AppData\Local\Temp\surefire2535146273307123428\surefirebooter-20260907213912283_3.jar C:\Users\ADMIN\AppData\Local\Temp\surefire2535146273307123428 2026-09-07T21-39-12_131-jvmRun1 surefire-20260907213912283_1tmp surefire_0-20260907213912283_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\ADMIN\AppData\Local\Temp\surefire10219521270317498855\surefirebooter-20260907220955001_3.jar C:\Users\ADMIN\AppData\Local\Temp\surefire10219521270317498855 2026-09-07T22-09-54_866-jvmRun1 surefire-20260907220955001_1tmp surefire_0-20260907220955001_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\target\test-classes;C:\Projects\guacadmin-vanilla-java\guacadmin-vanilla-java\target\classes;C:\Users\ADMIN\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.0.0\jakarta.servlet-api-6.0.0.jar;C:\Users\ADMIN\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\3.1.0\jakarta.servlet.jsp-api-3.1.0.jar;C:\Users\ADMIN\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:\Users\ADMIN\.m2\repository\jakarta\el\jakarta.el-api\5.0.0\jakarta.el-api-5.0.0.jar;C:\Users\ADMIN\.m2\repository\org\glassfish\web\jakarta.servlet.jsp.jstl\3.0.1\jakarta.servlet.jsp.jstl-3.0.1.jar;C:\Users\ADMIN\.m2\repository\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar;C:\Users\ADMIN\.m2\repository\com\mysql\mysql-connector-j\8.3.0\mysql-connector-j-8.3.0.jar;C:\Users\ADMIN\.m2\repository\com\google\protobuf\protobuf-java\3.25.1\protobuf-java-3.25.1.jar;C:\Users\ADMIN\.m2\repository\at\favre\lib\bcrypt\0.10.2\bcrypt-0.10.2.jar;C:\Users\ADMIN\.m2\repository\at\favre\lib\bytes\1.5.0\bytes-1.5.0.jar;C:\Users\ADMIN\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\ADMIN\.m2\repository\ch\qos\logback\logback-classic\1.5.3\logback-classic-1.5.3.jar;C:\Users\ADMIN\.m2\repository\ch\qos\logback\logback-core\1.5.3\logback-core-1.5.3.jar;C:\Users\ADMIN\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.0\jackson-databind-2.17.0.jar;C:\Users\ADMIN\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.0\jackson-annotations-2.17.0.jar;C:\Users\ADMIN\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.0\jackson-core-2.17.0.jar;C:\Users\ADMIN\.m2\repository\net\bytebuddy\byte-buddy\1.14.9\byte-buddy-1.14.9.jar;C:\Users\ADMIN\.m2\repository\com\sun\mail\jakarta.mail\2.0.1\jakarta.mail-2.0.1.jar;C:\Users\ADMIN\.m2\repository\com\sun\activation\jakarta.activation\2.0.1\jakarta.activation-2.0.1.jar;C:\Users\ADMIN\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\ADMIN\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\ADMIN\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ADMIN\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\ADMIN\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ADMIN\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\ADMIN\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\ADMIN\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\ADMIN\.m2\repository\org\mockito\mockito-junit-jupiter\5.10.0\mockito-junit-jupiter-5.10.0.jar;C:\Users\ADMIN\.m2\repository\org\mockito\mockito-core\5.10.0\mockito-core-5.10.0.jar;C:\Users\ADMIN\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.11\byte-buddy-agent-1.14.11.jar;C:\Users\ADMIN\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\ADMIN\.m2\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;C:\Users\ADMIN\.m2\repository\org\projectlombok\lombok\1.18.30\lombok-1.18.30.jar;C:\Users\ADMIN\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.2\jackson-datatype-jsr310-2.15.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\ADMIN\AppData\Local\Temp\surefire2535146273307123428\surefirebooter-20260907213912283_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\ADMIN\AppData\Local\Temp\surefire10219521270317498855\surefirebooter-20260907220955001_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.4+8-LTS-274"/>
@@ -58,55 +58,55 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="login_withLockedAccount_returnsLocked" classname="com.guacadmin.service.AuthServiceTest" time="1.291">
-    <system-out><![CDATA[21:39:12,900 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.5.3
-21:39:12,900 |-INFO in ch.qos.logback.classic.util.ContextInitializer@11bb571c - No custom configurators were discovered as a service.
-21:39:12,900 |-INFO in ch.qos.logback.classic.util.ContextInitializer@11bb571c - Trying to configure with ch.qos.logback.classic.joran.SerializedModelConfigurator
-21:39:12,901 |-INFO in ch.qos.logback.classic.util.ContextInitializer@11bb571c - Constructed configurator of type class ch.qos.logback.classic.joran.SerializedModelConfigurator
-21:39:12,904 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.scmo]
-21:39:12,904 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.scmo]
-21:39:12,910 |-INFO in ch.qos.logback.classic.util.ContextInitializer@11bb571c - ch.qos.logback.classic.joran.SerializedModelConfigurator.configure() call lasted 3 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
-21:39:12,910 |-INFO in ch.qos.logback.classic.util.ContextInitializer@11bb571c - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
-21:39:12,910 |-INFO in ch.qos.logback.classic.util.ContextInitializer@11bb571c - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
-21:39:12,910 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-21:39:12,912 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [file:/C:/Projects/guacadmin-vanilla-java/guacadmin-vanilla-java/target/classes/logback.xml]
-21:39:12,980 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [CONSOLE]
-21:39:12,980 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
-21:39:12,986 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-21:39:13,007 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [APP_FILE]
-21:39:13,007 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
-21:39:13,019 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@2085745483 - setting totalSizeCap to 1 GB
-21:39:13,022 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@2085745483 - Will use gz compression
-21:39:13,023 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@2085745483 - Will use the pattern /var/log/guacadmin/application.%d{yyyy-MM-dd}.%i.log for the active file
-21:39:13,026 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@5495333e - The date pattern is 'yyyy-MM-dd' from file name pattern '/var/log/guacadmin/application.%d{yyyy-MM-dd}.%i.log.gz'.
-21:39:13,026 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@5495333e - Roll-over at midnight.
-21:39:13,027 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@5495333e - Setting initial period to 2026-09-07T16:08:57.480Z
-21:39:13,027 |-WARN in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@5495333e - SizeAndTimeBasedFNATP is deprecated. Use SizeAndTimeBasedRollingPolicy instead
-21:39:13,027 |-WARN in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@5495333e - For more information see http://logback.qos.ch/manual/appenders.html#SizeAndTimeBasedRollingPolicy
-21:39:13,029 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-21:39:13,032 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[APP_FILE] - Active log file name: /var/log/guacadmin/application.log
-21:39:13,032 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[APP_FILE] - File property is set to [/var/log/guacadmin/application.log]
-21:39:13,033 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [AUDIT_FILE]
-21:39:13,033 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
-21:39:13,033 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@706895319 - Will use gz compression
-21:39:13,033 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@706895319 - Will use the pattern /var/log/guacadmin/audit.%d{yyyy-MM-dd}.log for the active file
-21:39:13,034 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern '/var/log/guacadmin/audit.%d{yyyy-MM-dd}.log.gz'.
-21:39:13,034 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
-21:39:13,034 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2026-09-07T15:32:58.781Z
-21:39:13,034 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-21:39:13,035 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[AUDIT_FILE] - Active log file name: /var/log/guacadmin/audit.log
-21:39:13,035 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[AUDIT_FILE] - File property is set to [/var/log/guacadmin/audit.log]
-21:39:13,035 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [AUDIT] to INFO
-21:39:13,037 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [AUDIT] to false
-21:39:13,037 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [AUDIT_FILE] to Logger[AUDIT]
-21:39:13,037 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[AUDIT]
-21:39:13,039 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.zaxxer.hikari] to WARN
-21:39:13,039 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
-21:39:13,039 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[ROOT]
-21:39:13,039 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [APP_FILE] to Logger[ROOT]
-21:39:13,039 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@61eaec38 - End of configuration.
-21:39:13,039 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@125290e5 - Registering current configuration as safe fallback point
-21:39:13,039 |-INFO in ch.qos.logback.classic.util.ContextInitializer@11bb571c - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 129 milliseconds. ExecutionStatus=DO_NOT_INVOKE_NEXT_IF_ANY
+  <testcase name="login_withLockedAccount_returnsLocked" classname="com.guacadmin.service.AuthServiceTest" time="1.315">
+    <system-out><![CDATA[22:09:55,609 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.5.3
+22:09:55,612 |-INFO in ch.qos.logback.classic.util.ContextInitializer@57576994 - No custom configurators were discovered as a service.
+22:09:55,613 |-INFO in ch.qos.logback.classic.util.ContextInitializer@57576994 - Trying to configure with ch.qos.logback.classic.joran.SerializedModelConfigurator
+22:09:55,614 |-INFO in ch.qos.logback.classic.util.ContextInitializer@57576994 - Constructed configurator of type class ch.qos.logback.classic.joran.SerializedModelConfigurator
+22:09:55,617 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.scmo]
+22:09:55,617 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.scmo]
+22:09:55,622 |-INFO in ch.qos.logback.classic.util.ContextInitializer@57576994 - ch.qos.logback.classic.joran.SerializedModelConfigurator.configure() call lasted 4 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+22:09:55,622 |-INFO in ch.qos.logback.classic.util.ContextInitializer@57576994 - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+22:09:55,622 |-INFO in ch.qos.logback.classic.util.ContextInitializer@57576994 - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+22:09:55,622 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+22:09:55,624 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [file:/C:/Projects/guacadmin-vanilla-java/guacadmin-vanilla-java/target/classes/logback.xml]
+22:09:55,696 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [CONSOLE]
+22:09:55,696 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+22:09:55,702 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:09:55,724 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [APP_FILE]
+22:09:55,724 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:09:55,738 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1634387050 - setting totalSizeCap to 1 GB
+22:09:55,740 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1634387050 - Will use gz compression
+22:09:55,741 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1634387050 - Will use the pattern /var/log/guacadmin/application.%d{yyyy-MM-dd}.%i.log for the active file
+22:09:55,743 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@67b9b51a - The date pattern is 'yyyy-MM-dd' from file name pattern '/var/log/guacadmin/application.%d{yyyy-MM-dd}.%i.log.gz'.
+22:09:55,743 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@67b9b51a - Roll-over at midnight.
+22:09:55,745 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@67b9b51a - Setting initial period to 2026-09-07T16:14:37.929Z
+22:09:55,745 |-WARN in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@67b9b51a - SizeAndTimeBasedFNATP is deprecated. Use SizeAndTimeBasedRollingPolicy instead
+22:09:55,745 |-WARN in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@67b9b51a - For more information see http://logback.qos.ch/manual/appenders.html#SizeAndTimeBasedRollingPolicy
+22:09:55,747 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:09:55,751 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[APP_FILE] - Active log file name: /var/log/guacadmin/application.log
+22:09:55,751 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[APP_FILE] - File property is set to [/var/log/guacadmin/application.log]
+22:09:55,751 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [AUDIT_FILE]
+22:09:55,751 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:09:55,752 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@302366050 - Will use gz compression
+22:09:55,752 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@302366050 - Will use the pattern /var/log/guacadmin/audit.%d{yyyy-MM-dd}.log for the active file
+22:09:55,752 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern '/var/log/guacadmin/audit.%d{yyyy-MM-dd}.log.gz'.
+22:09:55,752 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:09:55,753 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2026-09-07T16:14:21.957Z
+22:09:55,753 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:09:55,753 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[AUDIT_FILE] - Active log file name: /var/log/guacadmin/audit.log
+22:09:55,753 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[AUDIT_FILE] - File property is set to [/var/log/guacadmin/audit.log]
+22:09:55,754 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [AUDIT] to INFO
+22:09:55,757 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [AUDIT] to false
+22:09:55,757 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [AUDIT_FILE] to Logger[AUDIT]
+22:09:55,757 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[AUDIT]
+22:09:55,757 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.zaxxer.hikari] to WARN
+22:09:55,757 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+22:09:55,757 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[ROOT]
+22:09:55,757 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [APP_FILE] to Logger[ROOT]
+22:09:55,757 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@7ef27d7f - End of configuration.
+22:09:55,758 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@490caf5f - Registering current configuration as safe fallback point
+22:09:55,758 |-INFO in ch.qos.logback.classic.util.ContextInitializer@57576994 - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 136 milliseconds. ExecutionStatus=DO_NOT_INVOKE_NEXT_IF_ANY
 
 ]]></system-out>
     <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (C:\Users\ADMIN\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.11\byte-buddy-agent-1.14.11.jar)
@@ -115,19 +115,19 @@ WARNING: If a serviceability tool is not in use, please run with -Djdk.instrumen
 WARNING: Dynamic loading of agents will be disallowed by default in a future release
 ]]></system-err>
   </testcase>
-  <testcase name="login_withValidCredentials_returnsSuccess" classname="com.guacadmin.service.AuthServiceTest" time="0.457">
-    <system-out><![CDATA[2026-09-07 21:39:14.794 [main] INFO  c.g.service.impl.AuthServiceImpl - User 'testuser' logged in from IP=127.0.0.1
+  <testcase name="login_withValidCredentials_returnsSuccess" classname="com.guacadmin.service.AuthServiceTest" time="0.467">
+    <system-out><![CDATA[2026-09-07 22:09:57.542 [main] INFO  c.g.service.impl.AuthServiceImpl - User 'testuser' logged in from IP=127.0.0.1
 ]]></system-out>
   </testcase>
-  <testcase name="login_withExpiredLock_autoUnlocksAndSucceeds" classname="com.guacadmin.service.AuthServiceTest" time="0.452">
-    <system-out><![CDATA[2026-09-07 21:39:15.253 [main] INFO  c.g.service.impl.AuthServiceImpl - User 'testuser' logged in from IP=127.0.0.1
+  <testcase name="login_withExpiredLock_autoUnlocksAndSucceeds" classname="com.guacadmin.service.AuthServiceTest" time="0.45">
+    <system-out><![CDATA[2026-09-07 22:09:58.002 [main] INFO  c.g.service.impl.AuthServiceImpl - User 'testuser' logged in from IP=127.0.0.1
 ]]></system-out>
   </testcase>
-  <testcase name="login_withUnknownUser_returnsFailure" classname="com.guacadmin.service.AuthServiceTest" time="0.234"/>
-  <testcase name="login_afterMaxFailedAttempts_locksAccount" classname="com.guacadmin.service.AuthServiceTest" time="0.455">
-    <system-out><![CDATA[2026-09-07 21:39:15.942 [main] WARN  c.g.service.impl.AuthServiceImpl - Account 'testuser' locked after 5 failed attempts until 2026-09-07T22:09:15.942632600
+  <testcase name="login_withUnknownUser_returnsFailure" classname="com.guacadmin.service.AuthServiceTest" time="0.227"/>
+  <testcase name="login_afterMaxFailedAttempts_locksAccount" classname="com.guacadmin.service.AuthServiceTest" time="0.456">
+    <system-out><![CDATA[2026-09-07 22:09:58.684 [main] WARN  c.g.service.impl.AuthServiceImpl - Account 'testuser' locked after 5 failed attempts until 2026-09-07T22:39:58.684517400
 ]]></system-out>
   </testcase>
   <testcase name="login_withDisabledAccount_returnsDisabled" classname="com.guacadmin.service.AuthServiceTest" time="0.228"/>
-  <testcase name="login_withWrongPassword_returnsFailure" classname="com.guacadmin.service.AuthServiceTest" time="0.447"/>
+  <testcase name="login_withWrongPassword_returnsFailure" classname="com.guacadmin.service.AuthServiceTest" time="0.448"/>
 </testsuite>

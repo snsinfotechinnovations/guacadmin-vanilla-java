@@ -48,6 +48,57 @@ CREATE TABLE IF NOT EXISTS app_user (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- ============================================================
+--  Page catalog and role-based page access
+-- ============================================================
+CREATE TABLE IF NOT EXISTS page_definition (
+    page_key      VARCHAR(64)  NOT NULL,
+    label         VARCHAR(128) NOT NULL,
+    section_name  VARCHAR(64)  NOT NULL,
+    route_path    VARCHAR(256) NOT NULL,
+    sort_order    INT          NOT NULL,
+    active        TINYINT(1)   NOT NULL DEFAULT 1,
+    PRIMARY KEY (page_key),
+    UNIQUE KEY uq_page_route (route_path)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS role_page_permission (
+    role_name ENUM('ADMIN','AUDITOR','USER') NOT NULL,
+    page_key  VARCHAR(64) NOT NULL,
+    allowed   TINYINT(1) NOT NULL DEFAULT 0,
+    PRIMARY KEY (role_name, page_key),
+    CONSTRAINT fk_permission_page FOREIGN KEY (page_key) REFERENCES page_definition(page_key)
+        ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+INSERT IGNORE INTO page_definition (page_key, label, section_name, route_path, sort_order) VALUES
+    ('DASHBOARD', 'Dashboard', 'Main', '/admin/dashboard', 10),
+    ('USERS', 'Manage Users', 'Users', '/admin/users', 20),
+    ('ACTIVE_SESSIONS', 'Active Sessions', 'Reports', '/admin/reports/sessions/active', 30),
+    ('SESSION_HISTORY', 'Session History', 'Reports', '/admin/reports/sessions/historical', 40),
+    ('CONCURRENT_SESSIONS', 'Concurrent Sessions', 'Reports', '/admin/reports/sessions/concurrent', 50),
+    ('TOP_USERS', 'Top Users', 'Reports', '/admin/reports/users/top', 60),
+    ('TOP_CONNECTIONS', 'Top Connections', 'Reports', '/admin/reports/connections/top', 70),
+    ('REMOTE_HOSTS', 'Remote Hosts', 'Reports', '/admin/reports/remote-hosts', 80),
+    ('AFTER_HOURS', 'After-Hours Access', 'Security', '/admin/reports/security/after-hours', 90),
+    ('SUSPICIOUS_ACTIVITY', 'Suspicious Activity', 'Security', '/admin/reports/security/suspicious', 100),
+    ('AUDIT_LOG', 'Audit Log', 'Security', '/admin/audit', 110),
+    ('PERMISSIONS', 'Page Access', 'Administration', '/admin/permissions', 120);
+
+INSERT IGNORE INTO role_page_permission (role_name, page_key, allowed) VALUES
+    ('ADMIN', 'DASHBOARD', 1), ('ADMIN', 'USERS', 1),
+    ('ADMIN', 'ACTIVE_SESSIONS', 1), ('ADMIN', 'SESSION_HISTORY', 1),
+    ('ADMIN', 'CONCURRENT_SESSIONS', 1), ('ADMIN', 'TOP_USERS', 1),
+    ('ADMIN', 'TOP_CONNECTIONS', 1), ('ADMIN', 'REMOTE_HOSTS', 1),
+    ('ADMIN', 'AFTER_HOURS', 1), ('ADMIN', 'SUSPICIOUS_ACTIVITY', 1),
+    ('ADMIN', 'AUDIT_LOG', 1), ('ADMIN', 'PERMISSIONS', 1),
+    ('AUDITOR', 'DASHBOARD', 1), ('AUDITOR', 'ACTIVE_SESSIONS', 1),
+    ('AUDITOR', 'SESSION_HISTORY', 1), ('AUDITOR', 'CONCURRENT_SESSIONS', 1),
+    ('AUDITOR', 'TOP_USERS', 1), ('AUDITOR', 'TOP_CONNECTIONS', 1),
+    ('AUDITOR', 'REMOTE_HOSTS', 1), ('AUDITOR', 'AFTER_HOURS', 1),
+    ('AUDITOR', 'SUSPICIOUS_ACTIVITY', 1), ('AUDITOR', 'AUDIT_LOG', 1),
+    ('USER', 'DASHBOARD', 1), ('USER', 'ACTIVE_SESSIONS', 1);
+
+-- ============================================================
 --  Audit Log – dual-stream (this table is stream #1)
 -- ============================================================
 CREATE TABLE IF NOT EXISTS admin_audit_log (
