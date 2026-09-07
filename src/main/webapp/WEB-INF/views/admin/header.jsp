@@ -59,8 +59,16 @@
 <div class="main-content">
     <div class="topbar">
         <span class="topbar-title">${pageTitle}</span>
-        <div class="topbar-user">
-            <span><%= currentUser %></span>
-        </div>
+        <details class="topbar-user-menu">
+            <summary class="topbar-user">
+                <span><%= currentUser %></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"/>
+                </svg>
+            </summary>
+            <div class="topbar-user-dropdown">
+                <a href="<%= ctx %>/logout">Sign out</a>
+            </div>
+        </details>
     </div>
     <div class="page-content">
