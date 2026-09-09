@@ -1,11 +1,13 @@
 package com.guacadmin.model;
 
 import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 
 // ============================================================
 //  GuacamoleConnectionHistory - maps to guacamole_connection_history
 // ============================================================
 public class GuacamoleConnectionHistory {
+    private static final DateTimeFormatter DISPLAY_DATE_FORMAT = DateTimeFormatter.ofPattern("MMM dd, HH:mm");
     private Long historyId;
     private Long connectionId;
     private String connectionName;
@@ -33,6 +35,9 @@ public class GuacamoleConnectionHistory {
     public void setUsername(String username) { this.username = username; }
     public LocalDateTime getStartDate() { return startDate; }
     public void setStartDate(LocalDateTime startDate) { this.startDate = startDate; }
+    public String getStartDateFormatted() {
+        return startDate == null ? "" : startDate.format(DISPLAY_DATE_FORMAT);
+    }
     public LocalDateTime getEndDate() { return endDate; }
     public void setEndDate(LocalDateTime endDate) { this.endDate = endDate; }
     public String getRemoteHost() { return remoteHost; }

@@ -76,7 +76,7 @@
                                     <td>${s.connectionName}</td>
                                     <td><span class="badge badge-info">${s.protocol}</span></td>
                                     <td>${s.remoteHost}</td>
-                                    <td><fmt:formatDate value="${s.startDate}" pattern="MMM dd, HH:mm"/></td>
+                                    <td>${s.startDateFormatted}</td>
                                 </tr>
                             </c:forEach>
                         </c:otherwise>
